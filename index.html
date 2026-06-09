@@ -6,79 +6,214 @@
     <title>Document</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-
+  
   <body>
-    <!-- <header>
-      <div class="header-div">
-        <div class="left-section">
-          <img src="magnifier.png" />
-          <input type="text" value="Find a job" />
-        </div>
-        <div class="right-section">
-          <img src="Vector (1).png" />
-          <h5>Localization</h5>
-          <img src="vector(2).png" />
-        </div>
-      </div>
-      <button>Search</button>
-    </header> -->
     <main>
+      <div class="left-side">
       <header>
         <div class="header-div">
           <div class="left-section">
             <img src="magnifier.png" />
-            <input type="text" value="Find a job" />
+            <input type="text" placeholder="Find a job" />
           </div>
+
           <div class="right-section">
             <img src="Vector (1).png" />
-            <h5>Localization</h5>
+              <input type="text" placeholder="Localization" />
             <img src="vector(2).png" />
           </div>
         </div>
+
+        
         <button>Search</button>
       </header>
-      <div class="cards-content">
-        <span>Search Results</span>
+      <div class="cards-container">
+        <div class="cards-container-span">
+        <span id="first-span">Search Results</span>
         <span>1.100 results found</span>
+        </div>
+        <div class="cards">
+
         <div class="card-child">
-          <img src="netflix.png" />
-          <span>Backend .Net Developer</span>
+          <div class="card-img">
+           <img src="netflix.svg" />
+          </div>
+          <div class="cards-span">
+          <strong>Backend .Net Developer</strong>
           <span>Neflix</span>
+          </div>
           <ul>
             <li>Fullstack</li>
             <li>Angular</li>
             <li>Azure</li>
             <li>C#</li>
           </ul>
-          <img src="camera.png" />
+         
+          <div class="last-part">
+          <img src="Vector (3).png" />
           <span>$13k/month</span>
-          <span>6 mins ago</span>
+          </div>
+          <h4>6 mins ago</h4>
         </div>
 
         <div class="card-child">
-             <img src="google.png" />
-          <span>Mid Fullstack Developer</span>
+          <div class="card-img">
+          <img src="google.svg" />
+          </div>
+          <div class="cards-span">
+          <strong>Mid Fullstack Developer</strong>
           <span>Google</span>
+          </div>
           <ul>
             <li>Fullstack</li>
             <li>Angular</li>
             <li>Azure</li>
             <li>C#</li>
+            </br>
           </ul>
-          <img src="camera.png" />
+          <div class="last-part">
+          <img src="Vector (3).png" />
           <span>$15k/month</span>
-          <span>18 mins ago</span>
+          </div>
+     
+          <h4>18 mins ago</h4>
         </div>
 
-
-
+        <div class="card-child">
+          <div class="card-img">
+             <img src="Vector.svg" />
+          </div>
+          <div class="cards-span">
+          <strong>Full Stack Developer</strong>
+          <span>Dropbox</span>
+          </div>
+        
+          <ul>
+            <li>Fullstack</li>
+            <li>Angular</li>
+            <li>Azure</li>
+            <li>C#</li>
+            </br>
+          </ul>
+          <div class="last-part">
+           <img src="Vector (3).png" />
+          <span>$9k/month</span>
+          </div>
+          <h4>24 mins ago</h4>
         </div>
-        <div class="card-child"></div>
-        <div class="card-child"></div>
-        <div class="card-child"></div>
-        <div class="card-child"></div>
+
+        <div class="card-child">
+          <div class="card-img">
+              <img src="apple.svg" />
+          </div>
+          <div class="cards-span">
+          <strong>IT Software Consultant</strong>
+          <span>Apple</span>
+          </div>
+          <ul>
+            <li>C#</li>
+            <li>SQL</li>
+            <li>Azure</li>
+          </ul>
+     
+          <div class="last-part">
+          <img src="Vector (3).png" />
+          <span>$10k/month</span>
+          </div>
+      
+          <h4>$13k/month</h4>
+        </div>
+
+        <div class="card-child">
+           <div class="card-img">
+            <img src="abm.svg" />
+           </div>
+           <div class="cards-span">
+           <strong>.NET Developer</strong>
+           <span>IBM</span>
+           </div>
+          <ul>
+         
+            <li>Backend</li>
+            <li>.NET</li>
+            <li>.NET Core</li>
+          </ul>
+
+             </br>
+          <div class="last-part">
+          <img src="Vector (3).png" />
+          <span>$15k/month</span>
+          </div>
+          <h4>2 hours ago</h4>
+        </div>
+
+        <div class="card-child">
+          <div class="card-img">
+           <img src="facebook.svg" />
+          </div>
+          <div class="cards-span">
+            <strong>Platforms Engineer</strong>
+            <span>Facebook</span>
+           </div>
+         
+          <ul>
+            <li>DevOps</li>
+            <li>Ansible</li>
+            <li>Linux</li>
+             <li>Networks</li>
+          </ul>
+          <div class="last-part">
+           <img src="Vector (3).png" />
+          <span>$7k/month</span>
+          </div>
+     
+          <h4>1 day ago</h4>
+        </div>
+       </div>
+      </div>
+
+      </div>
+      <div class="right-side">
+      <div class="right-first-section"> 
+        <img src="netflix.svg"/>
+        <h2>Backend .Net Developer</h2>
+        <h3>Neflix</h3>
+        <p>+100 Applicants</p>
+      <hr>
+      </div>
+  
+    <div class="right-second-section">
+      <h3>Description</h3>
+      <p>Netflix is seeking a highly skilled and motivated Backend .NET Developer
+         to join our talented engineering team. As a Backend .NET Developer, you
+          will play a crucial role...  <a>read more</a>
+        </p>
+    </div>
+     <div class="right-third-section">
+      <h3>Skills</h3>
+      <ul>
+      <li>
+       Fullstack
+      </li>
+      <li>
+      Angular
+      </li>
+        <li>
+        Azure
+      </li>
+        <li>
+        C#
+      </li>
+      </ul>
+     </div>
+    </hr>
+    
+     <div class="right-forth-section">
+    <h3>Based salary</h3>
+    <h5>$13k/month</h5>
+    <button>Apply Now</button>
+    </div>
       </div>
     </main>
   </body>
-  <footer></footer>
 </html>
