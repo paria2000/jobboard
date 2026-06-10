@@ -4,7 +4,8 @@
 }
 html {
   margin-top: 20px;
-  margin-left: 170px;
+  margin-left: 240px;
+  margin-right: 280px;
   background-color: rgb(250, 245, 241);
 }
 body {
@@ -25,19 +26,18 @@ header {
   justify-content: space-between;
   flex-direction: row;
   align-items: center;
-  width: 780px;
+  width: 650px;
   height: 98px;
   border-radius: 32px;
   background-color: #f1f0f6;
 }
 .header-div {
-  margin-left: 50px;
+  margin-left: 30px;
   display: flex;
   align-items: center;
-  width: 540px;
+  width: 470px;
   background-color: aliceblue;
   height: 50px;
-
   border-radius: 16px;
   background-color: #ffffff;
 }
@@ -45,8 +45,8 @@ header {
 .left-section {
   display: flex;
   align-items: center;
-  width: 340px;
-  margin-left: 20px;
+  width: 300px;
+  margin-left: 10px;
   align-content: center;
   border-right: 4px rgb(227, 227, 234) solid;
   /* height: 80px; */
@@ -61,14 +61,18 @@ input {
 }
 .right-section {
   display: flex;
-  width: 170px;
+  width: 150px;
   justify-content: center;
   align-items: center;
-  font-size: 18px;
+  font-size: 16px;
   border-left-color: gray;
   margin-right: 10px;
 }
 
+strong {
+  font-family: sans-serif;
+  font-size: 14px;
+}
 .right-section img {
   width: 12px;
   height: 15px;
@@ -88,9 +92,8 @@ header button {
 .cards-container {
   display: block;
   justify-content: space-between;
-
   margin-top: 20px;
-  width: 780px;
+  width: 650px;
   height: 630px;
   justify-content: center;
   background-color: #f1f0f6;
@@ -102,7 +105,7 @@ header button {
   flex-direction: row;
   flex-wrap: wrap;
   margin-top: 20px;
-  margin-left: 8%;
+  margin-left: 4%;
   margin-right: 4%;
   gap: 35px;
 }
@@ -110,7 +113,7 @@ header button {
   line-break: auto;
   list-style: none;
   display: flex;
-  gap: 30px;
+  gap: 20px;
   padding-right: 90px;
   height: 20px;
   margin-top: 5px;
@@ -122,8 +125,9 @@ header button {
   flex-wrap: wrap;
   align-items: center;
   background-color: #ffffff;
-  width: 310px;
-  height: 155px;
+  gap: 10px;
+  width: 280px;
+  height: 145px;
   border-color: black;
   border-radius: 16px;
 }
@@ -135,7 +139,7 @@ header button {
 }
 ul:hover {
   transform: scale(1.02);
-  box-shadow: 0 10px 20px #bcc1a7;
+  box-shadow: 0 10px 20px #4e614b;
 }
 button:hover {
   transform: scale(1.02);
@@ -189,6 +193,7 @@ img {
 
 .cards-span span {
   color: gray;
+  font-size: 13.9px;
 }
 
 li {
@@ -205,6 +210,7 @@ li {
   flex-direction: row;
   width: 70px;
   align-items: center;
+  margin-top: 14px;
   font-size: 13px;
 }
 
@@ -214,19 +220,21 @@ li {
 }
 
 h4 {
-  margin-left: 160px;
+  margin-left: 180px;
   color: rgb(151, 156, 161);
+  margin-top: -50px;
   font-size: 13px;
 }
 .right-side {
-  padding-top: 30px;
+  padding-top: 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  /* padding-left: 20px; */
-  width: 320px;
+  padding-left: 20px;
+  width: 330px;
   background-color: #ffffff;
   border-radius: 32px;
+  padding-right: 30px;
 }
 
 .right-first-section {
@@ -234,7 +242,7 @@ h4 {
   flex-direction: column;
   align-items: start;
   width: 280px;
-  gap: 16px;
+  gap: 15px;
   border-bottom: 2px rgb(205, 198, 198) solid;
 }
 
@@ -271,7 +279,7 @@ h4 {
   flex-direction: column;
   align-items: start;
   width: 280px;
-  gap: 16px;
+  gap: 14px;
   border-bottom: 2px rgb(205, 198, 198) solid;
   padding-top: 20px;
   padding-bottom: 20px;
